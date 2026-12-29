@@ -9,9 +9,11 @@ const map = L.map("map", {
   maxZoom: 8,
 }).setView([20, 0], 2);
 
-L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
   attribution:
     '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">OpenStreetMap</a> contributors',
+
+  referrerPolicy: "strict-origin-when-cross-origin",
 }).addTo(map);
 
 /* Z-order clair :

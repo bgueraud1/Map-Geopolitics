@@ -214,7 +214,26 @@
   "lat": 11.5969,
   "lng": 43.1474,
   "file": "points/djibouti_doraleh.json"
-}
+},
+
+{
+    "name": "La France et les SMP ?",
+    "lat": 46.6034,
+    "lng": 1.8883,
+    "file": "points/la_france_et_les_smp.json"
+  },
+  {
+    "name": "Clarifier l'élargissement de la dissuasion française",
+    "lat": 46.6034,
+    "lng": 1.8883,
+    "file": "points/clarifier_elargissement_dissuasion_francaise.json"
+  },
+  {
+    "name": "Risques IA :",
+    "lat": 28.5,
+    "lng": -39.2,
+    "file": "points/risques_ia.json"
+  }
 
 
 

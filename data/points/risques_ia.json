@@ -1,0 +1,175 @@
+{
+  "id": "risques-ia",
+  "name": "Risques IA :",
+  "subtitle": "Risques, autonomie et diffusion de l'intelligence artificielle",
+  "sections": [
+    {
+      "title": "Risques IA :",
+      "blocks": [
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Executive order de 2023 impose transparence et sécurité, balayé par Trump dès janvier 2025."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Double course : perspective américaine : quelques entreprises massives vérouillent l'économie de l'IA. VS Chine : surtout open source, usage de distillation."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Rivalité industrielle au sein des entreprises, aucun frein au développement."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Course à l'IAG"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Deux signaux de danger : Mythos a été mis en quarantaine car découvrait trop facilement failles 0Day. Juillet : agents d'Open AI ont attaqué HuggingFace pour résoudre un problème."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Extinction humanité ?",
+      "blocks": [
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Possible si lien IA et biologie de synthèse pour développer pathogène vs lequel aucune défense immunitaire. Capacité de nuisance croit de toute façon avec capacité d'exécution des LLM."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Impact déjà visible sur cognition : problème pour esprit critique, réflexion, traitement de l'information."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Déséquilibre offense/défense : avantage structurelle à la découverte de vulnérabilités."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Nouveaux acteurs et autonomie",
+      "blocks": [
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Nouveaux acteurs : entreprises, groupes non-étatiques, individus…"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Mais surtout, machine comme acteur autonome."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Déploiement d'agents autonome pour toute population : bascule fondamentale car l'individu abdique une part de sa souveraineté et risque de mésusage."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Particularité : IA = une technologie mais aussi un facilitateur pour autres technologies."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Joue du grand nombre de données émises par tout objet connecté. Permet un profilage individuel précis, risque de manipulation de masse…"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Meta investigue pour intégrer un historique dans ses lunettes -- abdication mémoire."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Il y a pour l'instant une fuite en avant : naïveté des chercheurs qui veulent faire avancer science, méconnaissance des dirigeants."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Initiative Polymathe au GCSP : retrouver le croisement entre les sciences dans un même individu. Eviter la déresponsabilisation collective."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "A œuvrer séparément, les objectifs ne sont pas clairs : découvrir, commercialiser, réguler…"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

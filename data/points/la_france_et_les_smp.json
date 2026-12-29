@@ -1,0 +1,361 @@
+{
+  "id": "la-france-et-les-smp",
+  "name": "La France et les SMP ?",
+  "subtitle": "Externalisation, régalien et résilience",
+  "sections": [
+    {
+      "title": "La France et les SMP ?",
+      "blocks": [
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Dans les faits : dès 2003, GEOS engagée en Côte d'Ivoire pour évacuer des ressortissants français. Dépenses d'externalisation atteignent 2.5milliards en 2020."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Contraste avec condamnation mercenariat (Loi du 14 avril 2003). Malgré hybridation public-privé deds opération."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Frilosité au regard des Entreprises de Services de Sécurité et de Défense (ESSD) indispensables pour projection."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "==> efficacité budgétaire et sacralisation du régalien."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Traités de Westphalie puis Révolution Française (Valmy) et citoyen-soldat : légitimité de la force réside dans l'absence d'intérêt privé ==> personne publique (Weber, Rivero)."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "1990's : professionnalisation et baisse des crédits => recentrage des armées sur le cœur du métier. Administration pilotent des prestataires privés sans posséder les moyens de production."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Externalisation : 2 limites juridiques.",
+      "blocks": [
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "CC : principe inhérent à l'identité constitutionnelle de la France ==> pas de délégation d'une compétence de police administrative générale"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "CE, 1932, Ville de Castelnaudary : la police ne se délègue pas."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "==> participation aux hostilités est réservée aux forces étatiques, le reste (maintenance, logistique, renseignement, protection des sites) peut être contractuellement délégué;"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "cf Loi 2014 sur armement d'agents privés en haute mer sous légitime défense."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Décret 2025 : Opérateur de référence du minarm ==> cadre juridique stable qui établit des droits exclusifs ou spéciaux pour des entreprises privées."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Permet le contrôle par l'Etat, sans dilution de la souveraineté (cf rapport parlementaire Ménard-Viollet)."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Un exemple : Défense Conseil International (34% K par Etat). Forme des militaires étrangers. Rouage clef de l'exportation d'armements."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Un risque : perte de compétence technique au sein de l'armée et moindre résilience à la perte d'appui privé."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Transition vers économie de guerre : vers la résilience.",
+      "blocks": [
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Doctrine d'économie de guerre => accélération des cadences de production, stocks, sécurisation de la logistique."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Externalisation optimale pour paix relative mais affectée par chocs brutaux."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Attention, en réalité, changement moins impressionnant qu'il n'y paraît : d'abord tourné vers renouvellement prévu des forces nucléaires et peu sur le conventionnel. Transition très partielle vers économie de guerre, pas de modification du modèle d'armée."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Pourtant, intégration étroite des ESSD dans la planification de défense : construction d'un réseau de partenaires ==> éléments d'une profondeur capacitaire."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Enjeux stratégiques des sociétés privées :",
+      "blocks": [
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "En Afrique, armées régulières diplomatiquement contestées pour des raisons de souveraineté et non de droits humains."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Vide par fin de Barkhane et présence permanente France comblé par Africa Corps."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Entreprises françaises, contrairement à USA/UK se cantonnent à la maintenance et à la formation."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Cadre du Document de Montreux (2008) --> invite Etats à déterminer les services qui peuvent être sous-traités."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "En somme, faiblesse structurelle des entreprises françaises, longtemps sans doctrine (Cour des Comptes 2019)"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Conserver puissance et diluer coût politique. Contourner accusations néocolonialisme."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Mais double besoin de légitimité : conformité aux intérêts nationaux + contrôle effectif de l'Etat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Défi de la protection des libertés et de la souveraineté :",
+      "blocks": [
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "1- Pb protection libertés publiques (e.g. technologie surveillance par acteurs privés) pour empêcher l'auxilliaire logistique de devenir un prestataire sécuritaire. Ift contrôle étatique."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "2- Diffusion des savoir-faire militaires à des clients non-étatiques ou Etats tiers. E.g. Offensive croate dans le Krajina (lien à la société privée MPRI)."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "3- Dilution des responsabilités :"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "- pénale des personnels"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "- pénale des entreprises"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "- internationale de l'Etat"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Voie pénale complexe mais pas fermée : Amesys (complicité de torture) en 2011."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "4- Risque de dépendance structurelle à un secteur privé peu fiable sous le feu (inconnue)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "BILAN :",
+      "blocks": [
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "France externalise sans renoncer à son régalien. Clef est le contrôle de la chaîne par l'Etat."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Attention, législation crée des opérateurs de référence sans maîtrise effective de l'Etat => risque pour résilience, dilution et responsabilité."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Baisse du coût politique acceptable ssi conforme aux intérêts nationaux, responsabilité internationale et contrôle étatique effectif."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
