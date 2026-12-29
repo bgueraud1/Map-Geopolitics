@@ -486,7 +486,7 @@ async function init() {
   });
 
   try {
-    const countryIndex = await loadJSON("country-index.json");
+    const countryIndex = await loadJSON("data/country-index.json");
     if (Array.isArray(countryIndex)) {
       for (const item of countryIndex) registerCountryEntry(item);
     }
@@ -549,7 +549,7 @@ async function init() {
   }
 
   try {
-    const points = await loadJSON("points.json");
+    const points = await loadJSON("data/points.json");
     if (Array.isArray(points)) {
       points.forEach(addPoint);
     }
