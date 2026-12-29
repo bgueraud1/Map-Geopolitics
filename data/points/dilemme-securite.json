@@ -1,0 +1,624 @@
+{
+  "id": "dilemme-securite",
+  "name": "Le dilemme de sécurité",
+  "subtitle": "Interprétation des menaces, perceptions des dirigeants et risques d'escalade",
+  "sections": [
+    {
+      "title": "LE DILEMME DE SÉCURITÉ",
+      "blocks": [
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "2 acteurs dans situation défensive. Chacun la renforce mais voit l'autre partie l'interpréter comme un acte offensive."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "John Herz : peur au centre des RI."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "- Symbolisme aigu : pas possible de distinguer armements offensif/défensif."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "- Connaissance toujours imparfaite des intentions de l'autre + Etat cherchent à cacher, mentir."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "- Corollaire : besoin de renforcer moi-même mes capacités défensives."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "==> potentielle escalade incontrôlée."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Littérature affine les mécanismes : 2 dilemme."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "1/ Dilemme d'interprétation (cf supra. comment interpréter les actions de mon voisin ?)"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "2/ Ensuite, Dilemme de ma propre réaction (j'engage apaisement ou je rentre dans la course aux armements ?)"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "==> que considère t'on comme réellement dissuasif ? La ccopération pour convaincre que pas besoin de m'attaquer ou la démonstration de force pour décourager ?"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "--> il faut déterminer  intentions profondes"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Charles glaser"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Greedy"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "YES                      NO"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Yes\tGreedy\t\tSecurity seeker"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Security seeking"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "No\tPurely greedy   Unmotivated"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Etat voraces (récupérer terr., idéologie etc...) qui veulent modifier le statu quo."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Etat motivés par sécurité (volonté de maintenir le statu quo."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Nature des Etats conditionne l'efficacité de la réponse : Etat vorace interprète la non course aux armements comme de la faiblesse encourageante. Etat motivé par sécurité voit réponse agressive comme menace --> situation de base du dilemme."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "En réalité, motivations des Etats sont mixtes !"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Ex empirique : comment se comporter vs Russie 2010's ? Russie = Etat motivé par voracité ou sécurité ?"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Vorace : car historique d'agressions des voisins, procédures de désengagement des contrôles d'armements..."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Sécurité : car disent que extension OTAN = menace, capacité militaires américaines de frappes à longue portée = menace, interventionnisme militaire occidental = menace."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Les deux motivations sont empiriquement fondées."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "En réalité, la diplomatie européenne a encouragé Russie qui l'a perçu comme une faiblesse."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Dilemme de sécurité, seulement entre pairs ou aussi pour relations dissymétriques ?"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Cf stratégies de réponse : balancing (contrepoids à l'hegemon) OU bandwagoning (vassalisation) OU hedging (plusieurs patrons)."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Mais Etat fort peut souvent par lui-même contrebalancer une menace existante. Mais petit Etat ne le peut souvent que par l'alliance."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Dilemme de sécurité fonctionne seulement dans l'aspect tragique de la bonne foi de part et d'autre. Si l'un des deux veut agresser l'autre, dilemme devient simplement une mauvaise excuse : e.g. compétition pour suprématie coloniale en Afrique entre Etats européens."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Idem, réarmement européen ne pose pas de dilemme de sécurité à la Russie, c'est une logique de dissuasion face à la Russie."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Comment les dirigeants évaluent la menace ???"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Personnalité du dirigeant est très importante."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Perception menace : processus par lequel un acteur identifie et interprète les éléments potentiellement dangereux de son environnement. ==> Menace jamais brute mais traitée par perception."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "4 éléments d'évaluation de la menace."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Capacités :"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "quantité, qualité militaire, puissance économique adversaire en comparaison au sien propre. Arbitrage entre capacités offensives et défensives."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "2. Intentions :"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Distinction entre puissances de statu quo et puissances révisionnistes."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Attention : révisionnisme limité (e.g. Japon/RFA pdt GF) VS révisionnisme illimité (France napoléonienne, Allemagne nazie, Japon impérial)."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Attention, distinction vorace vs statu quo bancale : statu quo peut résulter d'un Etat vorace dissuadé, cherchant à dissimuler ses réelles intentions. ==> il faut trouver indices : e.g. sabotage systématique par la Russie de la maîtrise des armements en Europe."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "3. Résolution :"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Disposition à tenir la pression sans reculer."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "James Fearon --> a) coûts irrécupérables (dépenses en amont, déploiement de troupes…)"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "b) mains liées (créat° de pénalités que subira l'auteur en aval)"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Pas absolu : e.g. politique conciliante de Zelenski en début de mandat peut avoir conduit Poutine à juger sa résolution faible."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "4. Actions passées / Réputation"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Un Etat qui a reculé, pas mis ses menaces à exécution perd en crédibilité ? Partiellement, il a plus de chance d'être retesté dans une situation semblable."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Saddam déduit du malaise américain à engager des troupes au sol en Bosnie que les USA n'iraient pas en Irak."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Divergence d'interprétation d'une même situation"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Divers biais :"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Heuristique de disponibilité : rapprochement de situation avec l'information vive, au détriment de la tendance statistique"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Heuristique de représentativité : raisonnement par ressemblance perçue (Nasser néo Hitler, Corée néo Munich etc.)"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Ancrage : point de départ du raisonnement potentiellement faux (1973 : Israelien pense qu'Egypte n'a pas de capacité offensive)"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Aversion à la perte : inclinaison à reconnaître les menaces quand visualisation des pertes."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "L'erreur fondamentale d'attribution : Explication du comportement adverse par nature du régime (Iran enrichit uranium car régime)"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Réactance : Aversion à capitulation (pression soviétique sur Berlin, USA sur Cuba…)"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Raisonnement motivé : écarter information qui contredit ce que l'on croit (Truman écarte les indices de l'intervention chinoise en Corée)."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Deux profils de dirigeants :"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Faucons : modèle de dissuasion.  Perception d'un SI menaçant et d'une diplo moins efficace. Acceptent plus de risques, accordent plus d'importance aux signaux belliqueux de l'adverse. -- Eden, Vansittart"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Colombes : modèles de spirale. Conflit survient quand les Etats se méprennent mutuellement sur leurs capacités. -- Chamberlain, Henderson"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Biais biographiques :"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "expérience militaire (si pas combat, plus belliqueux que si expérience combattante)"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "âge : + âgé => + agressif car raccourcissement horizon temporel."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "degré d'auto-surveillance, attention à l'image projetée par soi."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Opposition (Rathbun) entre réalistes (puissance, retenue, facteurs structurels) et romantiques (action individuelle, idéaux…). E.g. Reagan pense que USA ont mission morale face à l'empire du mal URSS."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Attention : demeure une analyse, pas une prédiction."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Bien séparer les 4 dimensions de l'évaluation, privilégier les indices sur les déclarations, identifier le point de référence de l'adversaire sont 3 règles nécessaires."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

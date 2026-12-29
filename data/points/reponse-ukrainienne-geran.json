@@ -1,0 +1,75 @@
+{
+  "id": "reponse-ukrainienne-geran",
+  "name": "La réponse ukrainienne aux GERAN",
+  "subtitle": "Adaptation des moyens d'interception face aux drones russes",
+  "sections": [
+    {
+      "title": "LA RÉPONSE UKRAINIENNE AUX GERAN",
+      "blocks": [
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "moins d'un an. Grande réactivité."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Travaux sur vitesse des intercepteurs car Geran-4 peut atteindre 500km/h."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Geran 5 : jusqu'à 60km/h, approche les 7 km d'altitude."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Donc hors de portée des canons Gepard et des missiles portables Stinger et Piorun. Nécessite des système plus lourd comme le Buk ou l'Iris-T SLM."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "2025 : interception des Geran-2 par drones antiaérien qui percutent les Geran à pistons."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Drones à réaction russes coûte environ 60.000 dollars. Capacité de production de 3000 Geran-4/5 par mois."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Dans les 8 premiers de 2026 : Mindef ukrainien a approuvé 1526 nouveaux modèles d'armes et équipements. En grande progression. Dont 91% de l'industrie nationale."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

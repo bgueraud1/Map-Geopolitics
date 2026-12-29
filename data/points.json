@@ -233,6 +233,54 @@
     "lat": 28.5,
     "lng": -39.2,
     "file": "points/risques_ia.json"
+  },
+   {
+    "name": "Dissuasion française et protection des alliés européens",
+    "lat": 46.0000,
+    "lng": 2.0000,
+    "file": "points/dissuasion-francaise-protection-allies.json"
+  },
+  {
+    "name": "Chute d'Orban et régime de Vučić",
+    "lat": 44.8178,
+    "lng": 20.4569,
+    "file": "points/serbie-orban-vucic.json"
+  },
+  {
+    "name": "Réponse ukrainienne aux GERAN",
+    "lat": 50.4500,
+    "lng": 30.5233,
+    "file": "points/reponse-ukrainienne-geran.json"
+  },
+  {
+    "name": "Sociétés militaires privées",
+    "lat": 25.0000,
+    "lng": -40.0000,
+    "file": "points/societes-militaires-privees.json"
+  },
+  {
+    "name": "Golden Dome américain",
+    "lat": 38.9072,
+    "lng": -77.0369,
+    "file": "points/golden-dome.json"
+  },
+  {
+    "name": "Dilemme de sécurité",
+    "lat": 10.0000,
+    "lng": -35.0000,
+    "file": "points/dilemme-securite.json"
+  },
+  {
+    "name": "Coercition, dissuasion et contrainte face à l'Iran",
+    "lat": 35.6892,
+    "lng": 51.3890,
+    "file": "points/coercition-dissuasion-contrainte.json"
+  },
+  {
+    "name": "Conflit dans l'est de la RDC – AFC/M23",
+    "lat": -1.6585,
+    "lng": 29.2205,
+    "file": "points/conflit-est-rdc-afc-m23.json"
   }
 
 

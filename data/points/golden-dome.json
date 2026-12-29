@@ -1,0 +1,426 @@
+{
+  "id": "golden-dome",
+  "name": "Le Golden Dome américain",
+  "subtitle": "Défense antimissile, héritages stratégiques et conséquences géopolitiques",
+  "sections": [
+    {
+      "title": "LE GOLDEN DOME AMÉRICAIN",
+      "blocks": [
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Récapitulatif : déclaration mai 2025."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Devait être près en 3 ans. Intègre des défenses spatiales pour intercepter n'importe quel missile. Sanctuarisation de tout le territoire US."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Evidemment, infaisable. Mais vrai projet qui a des conséquences géopolitiques réelles et a engagé des fonds et des actions industrielles réelles."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Deux références claires : Reagan (SDI) et Iron Dome."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "SDI : 1983. Enorme programme de R&D dans techno spatiales et d'intercepteurs."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Réflexion née de l'utilsiation de l'espace par des fonctions tactiques (GPS au Vietnam… NRO de la CIA, ajd, Starlink en Ukraine) et non seulement stratégiques/nucléaires (donc sanctuarisé traditionnelement)."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "1970's, début de capacités soviétiques anti-satellite."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "==> pensée que espace ne doit pas être sanctuarisé. Reagan souhaite dénucléariser et intéressé par question spatiale."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Lasers spatiaux (échec) et \"galets brillants\". S'effondre ac fin GF."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Pourtant depuis 1972, ABM --> pas de protection pour garantir la stabilité."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Mais arsenaux tellement plus importants qu'ajd, que illusoire + ABL autorise défense pour la seconde frappe."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "1967 : Traité de l'espace. Pas ADM dans espace. Mais traite pas des armes spatiales, car difficile de les définir. En soi tout satellite peut être considéré comme une arme !"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Intérêt : si intercepteur part de l'espace, suppression de la phase de montée."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Iron Dome : système de défense multicouche. Essentiellement courte portée. Complété par Fronde de David + Arrow-2 et 3. Système efficace malgré coût financier considérable (1G par jour pdt Guerre en Iran). Pb disponibilité intercepteurs (cf THAAD retirés de CDS). Choix d'engager ou non le projectile. En réalité, couvre seulement quelques dizaines de milliers de km²."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Analogie n'a aucun sens. Ajd, rien n'existe depuis l'espace. USA 400 fois plus grand. Intérêt à renforcer l'ABM des USA contre les rogue states pour défendre bases, ports, sites stratégiques. Mais dôme illusoire."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Ajd, structure multi-couche existe déjà. Mais pas faite pour intercepter arsenaux russes ou chinois."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Deux types : interception pendant vol missile (Ground Based Interceptors, 44 entre Alaska et territoire US). Ou interception terminale (SM3 tirés depuis navires Aegis et THAAD et PAC-3)."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Attention, réseau d'alerte avancée est déjà spatial !!!"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Détection et suivi des menaces hypersoniques, de croisière rend cela beaucoup plus compliqué."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Ajd, dépasse le cadre des menaces nucléaires. But de profiter des évolutions pour densifier le réseau de détection et le rendre plus résilient. Réduire boucle OODA. Partie la plus sérieuse du Golden Dome mais pas gagné du tout. Demeure un objectif très difficile pour les industriels."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Reste du propos : 185 milliards pour tout protéger efficacement."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Infrastructure pas connue officiellement. Evidemment infaisable. Congrès à budgéter cela à 800milliards environ. Niargent, ni temps, ni compétences disponibles pour réaliser projet."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Obsession progresse pour inquiétude envers arsenal chinois et russe nucléaire ou conventionnel."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Equilibre entre glaive et bouclier manqué aux USA du fait de la guerre contre terrorisme."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Guam, Hawaii menacés par moyenne portée."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Contexte post-FNI sur nucléaire et conventionnel intermédiaire (dénoncé en 2019) et besoin de se protéger."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Burvesnik et Poséidon pour Poutine --> peur de la menace sud qui contourne le NORAD."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Connaissance adversaire baisse avec abandon des silos + arrêt des visites sur territoire russe."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "USA veulent plus jouer le jeu de la stabilité stratégique."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Evidemment déstabilisateur car autres Etats vont chercher à rétablir l'équilibre en développant armes plus puissantes."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Trump aime pas armes nucléaires. Déclare que se conforme à New Start malgré fin traité. Parallèle Reagan et crise des euromissiles : USA laissent autres Etats (Europe) à portée et se protègent eux seuls."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Manière dont meo réelle : plus de grands contrats cadres. Véhicules d'investissement : risque financier porté par industriel, sur fonds propres. Pousse de nouveaux acteurs (SpaceX, Anduril…) à intégrer marché en étant toujours en mode start-up avec un afflux de fonds considérable des investisseurs. Nouvelles méthodes de procurement."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "En somme, idées anciennes, capacités industrielles nouvelles."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Quelles seront les conséquences ? R&D peut en profiter mais incertain."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "En parallèle, autres secteurs américains manquent de moyens. Par exemple, crise des intercepteurs. Modernisation de la dissuasion nucléaire terrestre (programme Sentinelle) très en retard)."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Réaction des adversaires :"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Communiqués conjoints Russie/Chine qui qualifient le projet de déstabilisateur. Condamne doctrine. Perçu comme si ça pouvait marcher --> mauvais signal."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Chercheurs russes semblent contents : laisser US s'embourber et perdre argent dans un projet inutile qui laisse de côté les réelles priorités."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Probable cycle de course aux armements."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Encore plus stupide : si intercepteurs placés dans l'espace --> vulnérables car tout le monde sait où ils sont. Pas malin."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Gestion escalade dans l'espace difficile car C2 menacé par toute frappe dans espace : satellites de tout le monde peuvent être touchés par débris etc."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Conséquences pour Europe :"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Question du Groenland : utile pour Golden Dome. Pas certain, il existe un radar à Pitufik qui participe à l'alerte avancée. A priori, avec constellation satellite, devrait pas être utile. En réalité, Groenland utile dans architecture ACTUELLE, mais deviendra moins utile si Golden Dome."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Symbole de repli des USA sur eux-mêmes. S'accompagne d'un retrait américain des forces en Europe."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Interroge la coopération avec les systèmes de défense anti-missiles en place dans OTAN."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Pourrait nous forcer à participer ? ESSI allemand. Evidemment marche pas, souveraineté dégradée au profit d'Israel."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
