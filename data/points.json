@@ -281,7 +281,170 @@
     "lat": -1.6585,
     "lng": 29.2205,
     "file": "points/conflit-est-rdc-afc-m23.json"
+  },
+  {
+    "name": "Milices tchadiennes au Sahel 19/09/2026",
+    "lat": 12.1067,
+    "lng": 15.0444,
+    "file": "points/01-milices-tchadiennes-au-sahel-19-09-2026.json"
+  },
+  {
+    "name": "Sous-marins sud coréens",
+    "lat": 37.5660,
+    "lng": 126.9784,
+    "file": "points/02-sous-marins-sud-coreens.json"
+  },
+  {
+    "name": "Dans les processus d’intelligence artificielle militaires, l’humain devient difficile à intégrer",
+    "lat": 0.0000,
+    "lng": -30.0000,
+    "file": "points/03-dans-les-processus-d-intelligence-artificielle-militaires-l-humain-devient-difficile-a-integrer.json"
+  },
+  {
+    "name": "Propagande russe comme multiplicateur de force au service de l'effort de guerre",
+    "lat": 55.7558,
+    "lng": 37.6173,
+    "file": "points/04-propagande-russe-comme-multiplicateur-de-force-au-service-de-l-effort-de-guerre.json"
+  },
+  {
+    "name": "Actualité Ukraine.",
+    "lat": 48.9801,
+    "lng": 37.8168,
+    "file": "points/05-actualite-ukraine.json"
+  },
+  {
+    "name": "Sur la terminologie de l'attribution des attaques russes en Europe.",
+    "lat": 50.8467,
+    "lng": 4.3517,
+    "file": "points/06-sur-la-terminologie-de-l-attribution-des-attaques-russes-en-europe.json"
+  },
+  {
+    "name": "Le Royaume-Uni propose aux membres de la Joint Expeditionary Force une garantie nucléaire",
+    "lat": 51.5073,
+    "lng": -0.1277,
+    "file": "points/07-le-royaume-uni-propose-aux-membres-de-la-joint-expeditionary-force-une-garantie-nucleaire.json"
+  },
+  {
+    "name": "Shturm par Russie lors d'essais.",
+    "lat": 55.7558,
+    "lng": 37.6173,
+    "file": "points/08-shturm-par-russie-lors-d-essais.json"
+  },
+  {
+    "name": "Rivalités juridiques et stratégiques en Asie de l'Est.",
+    "lat": 20.4167,
+    "lng": 136.0833,
+    "file": "points/09-rivalites-juridiques-et-strategiques-en-asie-de-l-est.json"
+  },
+  {
+    "name": "Quelle guerre pour Ormouz ?",
+    "lat": 26.6000,
+    "lng": 56.5000,
+    "file": "points/10-quelle-guerre-pour-ormouz.json"
+  },
+  {
+    "name": "Dronisation champ de bataille",
+    "lat": 0.0000,
+    "lng": -30.0000,
+    "file": "points/11-dronisation-champ-de-bataille.json"
+  },
+  {
+    "name": "Russie – Vénézuéla : à qui perd gagne ?",
+    "lat": 10.5061,
+    "lng": -66.9144,
+    "file": "points/12-russie-venezuela-a-qui-perd-gagne.json"
+  },
+  {
+    "name": "Quel modèle pour la défense tech européenne.",
+    "lat": 50.8467,
+    "lng": 4.3517,
+    "file": "points/13-quel-modele-pour-la-defense-tech-europeenne.json"
+  },
+  {
+    "name": "Les fantômes impériaux de la relation sino-russe : un passé qui divise",
+    "lat": 50.2759,
+    "lng": 127.5264,
+    "file": "points/14-les-fantomes-imperiaux-de-la-relation-sino-russe-un-passe-qui-divise.json"
+  },
+  {
+    "name": "L’Europe face à la guerre hybride des services de renseignement russes",
+    "lat": 50.8467,
+    "lng": 4.3517,
+    "file": "points/15-l-europe-face-a-la-guerre-hybride-des-services-de-renseignement-russes.json"
+  },
+    {
+    "name": "MGCS, SCAF",
+    "lat": 48.5734,
+    "lng": 7.7521,
+    "file": "points/01-mgcs_scaf.json"
+  },
+  {
+    "name": "Discours île longue",
+    "lat": 48.304,
+    "lng": -4.56,
+    "file": "points/02-discours_ile_longue.json"
+  },
+  {
+    "name": "Violence de masse",
+    "lat": 0.0,
+    "lng": -30.0,
+    "file": "points/03-violence_de_masse.json"
+  },
+  {
+    "name": "Résilience économie russe :",
+    "lat": 55.7558,
+    "lng": 37.6173,
+    "file": "points/04-resilience_economie_russe.json"
+  },
+  {
+    "name": "Bab el-Mandeb",
+    "lat": 12.5833,
+    "lng": 43.3333,
+    "file": "points/05-bab_el_mandeb.json"
+  },
+  {
+    "name": "France et Asie du Nord-Est : puissances moyennes",
+    "lat": 37.5665,
+    "lng": 126.978,
+    "file": "points/06-france_et_asie_du_nord_est.json"
+  },
+      "name": "Financer les nouvelles dépenses militaires : un défi majeur pour la France, le Royaume-Uni et l’Allemagne",
+    "lat": 50.8503,
+    "lng": 4.3517,
+    "file": "points/11-financer_depenses_militaires.json"
+  },
+  {
+    "name": "Compétition sur Architecture du système : Chine modèle alternatif à la démocratie libérale, Russie, modèle aussi bien/mauvais que occident.",
+    "lat": 0.0,
+    "lng": -30.0,
+    "file": "points/12-competition_architecture_systeme.json"
+  },
+  {
+    "name": "L’intelligence artificielle, la robotique et le quantique : 3 révolutions arrivent dans les armées au même moment",
+    "lat": 0.0,
+    "lng": -30.0,
+    "file": "points/13-ia_robotique_quantique.json"
+  },
+  {
+    "name": "Tests sur les pays baltes.",
+    "lat": 59.3772,
+    "lng": 28.1903,
+    "file": "points/14-tests_pays_baltes.json"
+  },
+  {
+    "name": "Aguerrissement Corée du Nord",
+    "lat": 39.0392,
+    "lng": 125.7625,
+    "file": "points/15-aguerrissement_coree_nord.json"
+  },
+  {
+    "name": "Clarifier l'élargissement de la dissuasion française",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "file": "points/16-elargissement_dissuasion_francaise.json"
   }
+
+
 
 
 

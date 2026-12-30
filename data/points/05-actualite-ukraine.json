@@ -1,0 +1,102 @@
+{
+  "id": "actualite-ukraine",
+  "name": "Actualité Ukraine.",
+  "sections": [
+    {
+      "title": "Notes",
+      "blocks": [
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Opération Vivaldi, Lyman.\nSur plusieurs mois. Saillant russe du Nord Lyman anéanti (rivère Oskil ?).\nPoursuite lente, ni lent, ni manœuvre. (3e corps d'armée)"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Pince sud de Konstantinivka, également actions ukrainiennes. (Azov)\nPas dénué de compétition entre corps d'armée, d'autant plus que deux corps sont les deux qui sont organiquement finalisés.\nEntraînement, formation à l'action intégrée. Réforme interne."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Question irrésolue de la chute de Konstantinivk."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pourquoi cela a-t-il fonctionné ?",
+      "blocks": [
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "- Priorisation des ukrainiens sur cette zone car objectif des 5 oblasts pour Russie passe par prise intégrale de Donetsk.\n- Réforme organique des corps d'armée concernés.\n- phasage : éliminer zones d'infiltrations -- attaque drones sur zones de base + guerre électronique -- marche d'infanterie appuyée par artillerie.\nParvenir à opérer dans l'arrière (couper lignes communication, emploi drones terrestres parachutés…) --> interdiction en profondeur.\nDrone permet dilatation de la zone de combat. Corps d'armée adapté pour répondre à cette dilatation : penser manœuvre complexe avec un seul EM mais plusieurs niveaux de réponse tactique/opératif."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Dimension informationnelle :",
+      "blocks": [
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "- principe : sécurité, ne pas en parler. Rupture ère Sirsky.\nJoue sur la culture du mensonge russe, permet d'épaissir le brouillard de la guerre.\nJoue aussi sur gonflage des chiffres, opérations drapeaux, mensonges russes…\nProblèmes de décision quand données de commandement erronées.\n- transparence au plan tactique, mais pas au plus haut niveau (cf surprise de Koursk).\n- rendre dans guerre psychologique aussi.\n- effet politique, intérieure et extérieure."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Appropriation des techniques (matériels occidentaux) parfois difficile. E.g. F16, pensé pour une horizontalité du retex, parfois pas adapté à armée ukrainienne. Comment utiliser F-16 ? telle est la question : l'appropriation."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Variable météorologique : automne --> perte feuillage (laisse plus à découvert l'infanterie), mauvais temps pluie, vent (moins drones, pixel loc par IA difficile), gel, luminosité.\nFacteur structurant matériel. Mais aussi tactique : drones réduits donc retour d'un peu de liberté d'action.\nEtat des sols => boue, restreint progression à pied + blindés (plutôt privilégier quads)."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Hiver -> contraintes sur batteries drones, sur hommes dans fox-holes."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "En somme, développement continus, pas spectaculaires. Forme de manoeuvre positionnelle."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

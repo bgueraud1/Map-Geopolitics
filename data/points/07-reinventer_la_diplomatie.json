@@ -1,0 +1,116 @@
+{
+  "id": "07-reinventer_la_diplomatie",
+  "name": "Réinventer la diplomatie ?",
+  "subtitle": "",
+  "sections": [
+    {
+      "title": "RÉINVENTER LA DIPLOMATIE ?",
+      "blocks": [
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Essouflement diplomatie westphalienne/DI face au retour de la force."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Déliquescence OSCE, OMC, CSNU --> tout ordre post-2GM"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Modernité marquée par Etats souverains (GM), puis post-modernité par Etats solidaires (Edouard Glissant) et moins souverains. Risque : possède pas de quoi répondre à soif puissance des autres. Il existe base métaphysique du Droit International : DUDH (1948) mais vite marginalisé par Etats. Donc pas d'universel commun."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Reste la force, laquelle ? Capacité militaire à raser villes, civilisation ? Ou capacité à construire société harmonieuse ?"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Temporalité raccourcie, présentisme (Hartog) --> hypnotisme du court terme."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Définition de la souveraineté ?",
+      "blocks": [
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Anciennement : Jean Bodin : aucune limite, puissance de la République."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Aujourd'hui, semble reposer sur communauté de justice et vérité ==> Etat qui peut mutualiser."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Risque du pseudo-réalisme qui constitue une lâcheté : amnésie, fatalisme, relativisme, équilibrisme qui en réalité cèdent devant Russie."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Le diplomate doit concilier. Tension entre l'inconditionnel moral et le conditionnel diplomatique. Opposition entre diplomatie machiavélienne (pouvoir défensif, solitaire, léviathan) et de Loyola : confiance, innovation et prise de risque : lucidité, souplesse, bienveillance"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Piste face au déclin du multilatéralisme ? Fabrique de la Diplomatie en France, Forum de la Normandie pour la paix."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Urgence régulation IA."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

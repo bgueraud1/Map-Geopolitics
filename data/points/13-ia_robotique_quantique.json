@@ -1,0 +1,215 @@
+{
+  "id": "13-ia_robotique_quantique",
+  "name": "L’intelligence artificielle, la robotique et le quantique : 3 révolutions arrivent dans les armées au même moment",
+  "subtitle": "",
+  "sections": [
+    {
+      "title": "L’INTELLIGENCE ARTIFICIELLE, LA ROBOTIQUE ET LE QUANTIQUE : 3 RÉVOLUTIONS ARRIVENT DANS LES ARMÉES AU MÊME MOMENT",
+      "blocks": [
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Ruptures précédentes sur temps long : métallurgie, poudre noire, mécanisation, électronique."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Ajd, 3 transformations simultanées."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "IA la plus visible : automatisation des tâches, accélération, vers la super-intelligence. Cerveau humain = limite à conception et conduite opération, pour l'instant. Super-intelligence permet d'étudier solutions ds temps très court, pas forcément accessibles à l'être humain."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Déjà : autonomie ac capacité décision embarquée sur drones."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Drones autonomes (200 entreprises UA), ou missile de croisière S-71M Monochrome : recherche, identification, attaque autonome. Une plateforme unique pour le capteur, la décision et l'arme."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Idem pour projets de combat collaboratif : décorrelation entre nombre d'effecteurs et nombre d'opérateurs."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Septembre 2026 : Russie et USA retirent d'un projet ONU des garanties sur armes létales fondées sur IA."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Robotique humanoïde limitée par énergie et robustesse. Dépendance aux batteries nécessaires aux capteurs, calculateurs, actionneurs… Démonstrations de Quantico (USA, septembre 2026) témoignent des limites : incapacité à courir à 45km/h, porter 23kg et fonctionner 24h."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Emploi possible pour logistique, dans environnement connu. e.g. Phantom Mk1."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Armées utilisent robots terrestres : 25 143 missions en août 2026 selon UA."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Volonté d'associer robot terrestre à un drone qui le déposerait dans lignes ennemies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Quantique :",
+      "blocks": [
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Calcul, navigation, détection, cryptographie."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Casser chiffrements…"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "USA engagent remplacement de leurs protections actuelles en changeant standards FIPS 203 pour FIPS 204 et 205 dès 2024. Cryptographie post-quantique."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "également dans détection : Thales présente comme le futur au sommet de Londres 2026, Japon veut drones équipés de capteurs magnétiques quantiques autour des détroits du Pacifique..."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Trois ruptures se complètent : quantique améliore IA qui peut concevoir robots. Robots sont plateforme d'utilisation d'IA…"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "E.G. Chine via CETC teste essaims autonomes coordonnés (Atlas et Swarm-2)"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Japon similaire avec système SHIELD."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Remise en cause des doctrines militaires par association IA autonome, robot et capteur imbrouillable. Si puissance industrielle stable, pertes produisent effet financier/matériel mais pas politique car pas de perte humaine."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Equipements actuels restent dessinés autour des limites humaines : avion protège son pilote, blindé idem… Système autonome soumis à moins de contrainte et pas obligé de revenir."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Survenue du point d'inflexion peut affecter les programmes qui entrent en service en 2040/2050 qui ont été conçus avant l'accélération brutale des dernières années."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Nécessité de garder des architectures ouvertes et modulables."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

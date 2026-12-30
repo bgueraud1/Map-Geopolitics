@@ -1,0 +1,92 @@
+{
+  "id": "dans-les-processus-d-intelligence-artificielle-militaires-l-humain-devient-difficile-a-integrer",
+  "name": "Dans les processus d’intelligence artificielle militaires, l’humain devient difficile à intégrer",
+  "sections": [
+    {
+      "title": "Notes",
+      "blocks": [
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "USA : COmmission Tom Lantos des DH du Congrès : traitement d'une cible ramené de plusieurs heures à quelques minutes. Présence humaine garantit pas qu'elle ait le temps et l'info nécessaire pour décider.\nE.g. frappe sur école primaire de Minab en Iran."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Stratégie Pentagone 2023 : chaînes de frappe rapides, précises, résilientes. L'humain est le maillon lent de la chaîne.\nLe retirer permet d'exploiter à fond la vitesse de calcul, les capteurs… mais supprime aussi le dernier interrupteur potentiel.\nSon maintien est symbolique néanmoins car slt quelques secondes pour décider. Répond à un instinct plus qu'à un jugement."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Modèles statistiques sont non déterministes. Deux traitements successifs peuvent diverger. Chemin vers la réponse est complexe, instable et peu compréhensible.\nErreur issue d'un système assisté répartir la responsabilité entre  l’opérateur, le commandement, le fournisseur des données, l’intégrateur et le concepteur du modèle."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Une IA distincte pourrait contrôler le traitement. Préserve la vitesse mais ne supprime pas l'humain. Interfaces humain-machine doivent présenter plus d'éléments de décision et moins de résultat bruts. Nécessité de pouvoir identifier la provenance des données, les incertitudes, les règles de détermination. Nécessite une formation particulière des agents."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "USA ont déjà investi beaucoup : GenAI.mil (Gemini, Grok for Government, ChatGPT mil) mais plus pour administration, politique, logistique…"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Pékin suit : utilisent la distillation de modèles américains : transfert de certaines capacités d'un grand modèle vers un outil plus compact. (e.g. pour analyse vidéo par drone)."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Inde essaye coordonner des attaques en essaim.\nRussie, groupe kalachnikov essaye d'avoir une lunette intelligente qui reconnaît de petits drones volant à basse altitude."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Les armements les plus rapides compressent les délais de décision. Peu de place pour une vérification humaine complète. Conséquence d'escalade sont risquées.\nPrécédentes ruptures militaires ont déjà subi des tentatives de régulation, mais toutes sont dépassées. Gouvernance internationale de l'IA fragmentée entre labo, armées et entreprises privées."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Effort militaire porte sans doute davantage sur l'interface homme-machine."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

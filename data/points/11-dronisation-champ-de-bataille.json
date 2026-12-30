@@ -1,0 +1,80 @@
+{
+  "id": "dronisation-champ-de-bataille",
+  "name": "Dronisation champ de bataille",
+  "sections": [
+    {
+      "title": "Notes",
+      "blocks": [
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Définition : drone = système de forme variable.\nDronisation : pas uniforme et multivectorielle : intégration de capteurs, de liaisons de données, de procédures, de boucles décisionnelles nouvelles."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Révolution militaire : lecture technico-scientifique contredite par : l'apect politique de la guerre (Clausewitz) et par le constat historique que révolutions n'ont jamais constitué de rupture irréversible ((avantage obtenu est contingent)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Dronisation.",
+      "blocks": [
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Ruptures tactiques : modifie relation entre détection, ciblage et destruction. Changement de forme de la friction clausewitzienne, le brouillard est contesté par l'omniprésence des capteurs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Transformations opératives :",
+      "blocks": [
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "intégration dans les réseaux d'information, gestion de données… sophistication du cloud, fusion multi-capteurs et IA (cf programme Delta)\nMais attention, incertitude demeure présente."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Effets stratégiques et politico-sociaux.",
+      "blocks": [
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "doctrine et organisation : formes d'unités, logistique, innovation adaptée à haute intenstié. Accès à briques technologique duales…\nFormation et mobilisation de compétences dans la société, interface armée/industrie/civil densifiée. Notion de résilience…"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "En somme, dronisation a déjà des marqueurs forts de changement mais demeure une révolution en devenir. Dépend encore de l'automatisation par IA, des bouleversements politico-stratégiques associés..."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

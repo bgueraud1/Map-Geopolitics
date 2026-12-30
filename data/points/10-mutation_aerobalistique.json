@@ -1,0 +1,179 @@
+{
+  "id": "10-mutation_aerobalistique",
+  "name": "La mutation aérobalistique : une première approche",
+  "subtitle": "",
+  "sections": [
+    {
+      "title": "LA MUTATION AÉROBALISTIQUE : UNE PREMIÈRE APPROCHE",
+      "blocks": [
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "combinaison complexe de drones de toutes natures, de missiles balistiques et de croisière et d’avions de combat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chronologie :",
+      "blocks": [
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "2006 : le Hezbollah engage une campagne aérobalistique majeure contre Israël."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "2015 : disposant pourtant d’une armée de l’air puissante, la Corée du Sud surprend le monde en rendant public un vaste programme de missiles balistiques et de croisière à charge conventionnelle qui devra, dans l’hypothèse d’une guerre avec Pyongyang, étoffer sa kill chain."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "2017 : l’État islamique utilise les premiers drones permettant de larguer des grenades."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Février 2020 : durant la bataille d’Idlib, la Turquie utilise pour la première fois des drones tactiques dans des missions d’interdiction du champ de bataille, détruisant une centaine de véhicules et stoppant net une avancée syrienne."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Décembre 2020 : la guerre d’Artsakh démontre l’utilité des munitions rôdeuses"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Iran : possibilité pour Etat d'abandonner son aviation au profit des missiles."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Tous acteurs étatiques ou irréguliers sont armés de drones (cartels mexicains, Haïti, Guerre civile Birmanie, M23…)."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Phénomène d'ampleur : concerne tous les conflits, accentués par l'IA embarquée, provoque changement aviation…"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "+ prolifération balistique : achat missiles courte portée (ATACMS) + missilisation de roquettes + dvt de missiles moyenne portée (Chine, Corées, Oreshnik, Missile balistique de théâtre ???) + évolution des missiles de croisière."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Nivellement des capacités aérobalistique : effondrement des prix (500 à 3500 dollars pour un FPV ukrainien)."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Croisière : 100m$"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "OWA-UAV 30m-100m$"
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "accessibilité industrielle : producteurs de plus en plus nombreux."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "acessibilité technologique : GPS, miniaturisation des récepteurs difficilement brouillable. Géonavigation satellitaire."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Constellation satellitaire de communication. Arrivée de l'IA couplée aux systèmes optroniques pour cible et frappe et navigation."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Enfin, accessibilité des compétences techniques. Transferts de compétences bien moindres que pour avion de combat."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Attention !!! Disposer du matériel impose de disposer d'une doctrine claire !"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

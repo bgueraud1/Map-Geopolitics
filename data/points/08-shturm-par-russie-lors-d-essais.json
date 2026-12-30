@@ -1,0 +1,65 @@
+{
+  "id": "shturm-par-russie-lors-d-essais",
+  "name": "Shturm par Russie lors d'essais.",
+  "sections": [
+    {
+      "title": "Notes",
+      "blocks": [
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Shturm = char lourd téléopéré d'Uralvagonzavod utilisé pour Tsentr-2026."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Contexte de vulnérabilité des chars, y compris ceux équipés de l'Arena-M et ces 12 effecteurs."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Blindé néanmoins utile : puissance de feu, protection pour progresser, attirer les moyens antichars et drones…\nSupprimer équipage permet d'accepter plus de risque alors que l'adversaire doit conserver le même niveau de neutralisation."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Néanmoins, drones forment maillage si dense que difficile de voir le Shturm créer une rupture : il doit surtout désorganiser le réseau défensif local en concentrant les moyens adverses. Pas destiné à s'enfoncer profondément dans une brèche."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Chassis de T-72B3M, canon de 125mm raccourci : portée inférieure mais déplacement plus aisé en ville. Probable évolution vers 152mm pour une bariante.\n3 opérateurs le contrôlent depuis un véhicule habité. A portée de radio (3km) dont proche des combats."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Pour l'instant, Shturm pas adapté pour être protégé des attaques de drones."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

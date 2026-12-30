@@ -1,0 +1,106 @@
+{
+  "id": "quel-modele-pour-la-defense-tech-europeenne",
+  "name": "Quel modèle pour la défense tech européenne.",
+  "sections": [
+    {
+      "title": "Notes",
+      "blocks": [
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "conflit actuel entre industriels ayant bâti leur modèle sur les demandes étatiques entemps de paix et une multitude d'innovateurs prêts à repenser selon les besoins du conflit en Ukraine (cf déclaration outrancière du PDG de Theinmetall)."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Guerre impose conditions que entreprises comme Anduril (drones Ghost et Altius) ont fini par abandonner. DefTech (Palantir, Saronic, ShieldAI, Anduril) veulent moderniser le marché de l'armement : stratégie de risque, catalogue low-cost, production verticalement intégrée, algorithm et IA…\nEn Europe, modèle similaire, avec une levée bien moindre (2.5G$ en 2025 vs 14.2 aux US, mais +38%) et sans le réseau d'influence américain (législation davorable aux US) malgré conflit bien réel en Ukraine."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Guerre UE nourrit accélaration BITD du continent après 30 ans de léthargie, notamment par niveau inédit d'attrition qui rend impossible le modèle reposant sur quelques plateformes sophistiquées et couteuses ==> enjeu du HIGH-LOW MIX."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Mutation Deftech tirée quantitativement par : dronistes + UGV + spécialistes logiciels. cf, e.g. Alta Ares, Harmattan AI, Command AI…\nSouvent, sociétés sont PME duales qui pré-existaient (Shark Robotics, EOS TEchnologies, ALM Méca…).\nEn tête, France (45 entreprises \"New Defense\", devant UK (26), Allemagne (23) et Espagne (22). émergence baltes + Finlande, Plogne, Tchéquie."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Dans ces start up, nombreuses ont survécu au laboratoire ukrainien : Delair, Alta Ares, Parrot… qui ont été confronté à difficultés de terrains comme guerre électronique et surtout incapacité à fournir nombre suffisant de systèmes.\nUA produit elle-même 4M drones FPV par an, 50.000 UGV et 350.000 intercepteurs low-cost. Expertise réelle, demandée notamment au MO, est -en mesure d'exporter ses systèmes et sa production (e.g. drone Octopus Interceptor au RU)."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Cheminement Deftech ukrainienne : gvt favorise utilisation systèmes expérimentaux sur champ de bataille ==> décentralisation de l'innovation, production par imprimantes 3D, réduction des délais de déploiement.\nPlateforme numérique d'achat (e.g. cluster Brave1 : chaque régiment y gère les récoltes de fonds et l'expression des besoins, les fournisseurs lauréats obtiennent subventions.\nEn France, accord Brave France en 2025 et 2026 pour inclure propositions de ses entreprises au catalogue ukrainien et s'inspirer du modèle."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Initiatives civilo-militaires (Victory Drones) assurent diffusion des savoirs dans populaition."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Déclaration PDG Rheinmetall révèle prisme de valeur alors même qu'un drone à 1000€ peut neutraliser un Leopard. Logique : son CA à tripler depuis 4 ans.\nStart-ups remplaceront pas les industriels historiques, mais leur agilité est nécessaire pour se préparer à la robotisation du champs de bataille."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Nécessite synergie :",
+      "blocks": [
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "- entre Etats (licornes allemandes Helsing et Stark ont ouvert usines en All et UK)\n- avec industrie : accords interentreprises entre petits et grands : Dassaut Aviation + Harmattan AI pour combat aérien collaboratif."
+            }
+          ]
+        },
+        {
+          "type": "bullet",
+          "parts": [
+            {
+              "type": "text",
+              "value": "Seulement, pas de passage à l'économie de guerre ==> commande publique conditionne l'effort de production. Même si facilitateurs : DIANA (OTAN) AID/DGA  avec PActe Drone (France)…"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
